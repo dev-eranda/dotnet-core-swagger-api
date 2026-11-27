@@ -17,7 +17,7 @@ namespace api.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "7.0.0")
+                .HasAnnotation("ProductVersion", "10.0.15")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -51,13 +51,15 @@ namespace api.Migrations
                     b.HasData(
                         new
                         {
-                            Id = "a6b161ca-6664-46c7-b2ce-c0d65c3fc952",
+                            Id = "a1b2c3d4-0000-0000-0000-000000000001",
+                            ConcurrencyStamp = "a1b2c3d4-1111-0000-0000-000000000001",
                             Name = "Admin",
                             NormalizedName = "ADMIN"
                         },
                         new
                         {
-                            Id = "6ac5ebd6-e9d7-4c8c-95c9-96c01c248c83",
+                            Id = "a1b2c3d4-0000-0000-0000-000000000002",
+                            ConcurrencyStamp = "a1b2c3d4-1111-0000-0000-000000000002",
                             Name = "User",
                             NormalizedName = "USER"
                         });

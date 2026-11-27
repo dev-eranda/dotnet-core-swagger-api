@@ -37,14 +37,19 @@ namespace api.Data
 
             List<IdentityRole> roles = new List<IdentityRole>
             {
-                new IdentityRole {
+                new IdentityRole
+                {
+                    Id = "a1b2c3d4-0000-0000-0000-000000000001",
                     Name = "Admin",
-                    NormalizedName = "ADMIN"
+                    NormalizedName = "ADMIN",
+                    ConcurrencyStamp = "a1b2c3d4-1111-0000-0000-000000000001"
                 },
-
-                new IdentityRole {
+                new IdentityRole
+                {
+                    Id = "a1b2c3d4-0000-0000-0000-000000000002",
                     Name = "User",
-                    NormalizedName = "USER"
+                    NormalizedName = "USER",
+                    ConcurrencyStamp = "a1b2c3d4-1111-0000-0000-000000000002"
                 },
             };
             builder.Entity<IdentityRole>().HasData(roles);

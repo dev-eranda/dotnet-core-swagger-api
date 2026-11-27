@@ -8,7 +8,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace api.Migrations
 {
     /// <inheritdoc />
-    public partial class CommentOneToOne : Migration
+    public partial class InitialCreate : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -233,8 +233,8 @@ namespace api.Migrations
                 columns: new[] { "Id", "ConcurrencyStamp", "Name", "NormalizedName" },
                 values: new object[,]
                 {
-                    { "6ac5ebd6-e9d7-4c8c-95c9-96c01c248c83", null, "User", "USER" },
-                    { "a6b161ca-6664-46c7-b2ce-c0d65c3fc952", null, "Admin", "ADMIN" }
+                    { "a1b2c3d4-0000-0000-0000-000000000001", "a1b2c3d4-1111-0000-0000-000000000001", "Admin", "ADMIN" },
+                    { "a1b2c3d4-0000-0000-0000-000000000002", "a1b2c3d4-1111-0000-0000-000000000002", "User", "USER" }
                 });
 
             migrationBuilder.CreateIndex(
