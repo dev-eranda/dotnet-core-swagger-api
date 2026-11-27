@@ -1,12 +1,12 @@
 using System.Collections.Generic;
-using System.Threading.Tasks;
-using Microsoft.EntityFrameworkCore;
 using System.Linq;
+using System.Threading.Tasks;
 using api.Data;
-using api.interfaces;
-using api.Models;
 using api.Dtos.comment;
 using api.Helpers;
+using api.interfaces;
+using api.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace api.Repository
 {

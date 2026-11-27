@@ -1,11 +1,11 @@
 using System.Linq;
-using Microsoft.AspNetCore.Mvc;
 using System.Threading.Tasks;
-using Microsoft.AspNetCore.Authorization;
 using api.Dtos.Stock;
-using api.Mappers;
-using api.interfaces;
 using api.Helpers;
+using api.interfaces;
+using api.Mappers;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 
 namespace api.Controller
 {
